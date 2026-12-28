@@ -1,8 +1,8 @@
 {
-  "name": "audi-2026-starter",
+  "name": "design-importer-starter",
   "version": "0.1.0",
   "private": true,
-  "description": "Starter web project for Audi 2026 design importer.",
+  "description": "Brand-parameterized starter web project for a Figma design importer.",
   "scripts": {
     "start": "npx serve . -l 3000",
     "import": "node figma-import.js",
@@ -13,7 +13,7 @@
     "undici": "^5.2.0"
   },
   "devDependencies": {},
-  "keywords": ["audi", "design", "starter", "web"],
+  "keywords": ["design", "figma", "importer", "starter", "web"],
   "author": "",
   "license": "MIT"
 }

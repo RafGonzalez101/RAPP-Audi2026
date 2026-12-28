@@ -1,3 +1,8 @@
+:root {
+  /* --accent is set at runtime from config.js (BRAND.accent). */
+  --accent: #e30613;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -46,15 +51,15 @@ button {
   border: none;
   border-radius: 14px;
   padding: 14px 22px;
-  background: #e30613;
+  background: var(--accent);
   color: white;
   font-size: 1rem;
   cursor: pointer;
-  transition: transform 0.2s ease, background 0.2s ease;
+  transition: transform 0.2s ease, filter 0.2s ease;
 }
 
 button:hover {
-  background: #ff2d3c;
+  filter: brightness(1.15);
   transform: translateY(-1px);
 }
 
